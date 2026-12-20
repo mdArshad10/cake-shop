@@ -35,6 +35,13 @@
       "source": "boringmarketer/boring-marketing-skills",
       "sourceType": "github"
     },
+    "impeccable": {
+      "commit": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6",
+      "computedHash": "b8aa2b17eacffd2d44122e1fe104c456d1998e3a8272a8ad33329980e9b2113a",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
     "keyword-research": {
       "commit": "bd5aaedab44368d76326d98d488697158b886679",
       "computedHash": "233547f87e1ae8b2b337ca5a7a5641c3dac2d336120e3c6633b64cfbc37a3ef4",

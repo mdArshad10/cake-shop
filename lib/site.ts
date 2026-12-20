@@ -1,4 +1,4 @@
-const whatsappNumber = "9163350082"; // Demo number from the owner; replace before launch.
+const whatsappNumber = "918433764132";
 
 export const site = {
   name: "Junaira Bakes",
@@ -8,7 +8,7 @@ export const site = {
   whatsappNumber,
   supportEmail: "support@junariabakes.shop",
   offer: {
-    eyebrow: "Daily special",
+    eyebrow: "Made for your celebration",
     name: "Designer drip cakes",
     description: "Stylish cakes for modern celebrations.",
     occasions: ["Birthday", "Wedding", "Custom"],
