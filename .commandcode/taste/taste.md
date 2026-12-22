@@ -1,0 +1,1 @@
+- Wants the concept/approach discussed and agreed on before any design or code is written — present the idea first, then design, then implement. Confidence: 0.75
