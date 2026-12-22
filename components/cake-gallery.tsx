@@ -19,6 +19,8 @@ export default function CakeGallery({ cakes }: { cakes: Cake[] }) {
   const [visible, setVisible] = useState(INITIAL_COUNT);
   const [revealedFrom, setRevealedFrom] = useState<number | null>(null);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [slideDir, setSlideDir] = useState<1 | -1 | null>(null);
+  const [loadedSrc, setLoadedSrc] = useState<string | null>(null);
   const [announcement, setAnnouncement] = useState("");
   const gridRef = useRef<HTMLDivElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -35,10 +37,14 @@ export default function CakeGallery({ cakes }: { cakes: Cake[] }) {
     setVisible((current) => Math.min(current + STEP, cakes.length));
   };
 
-  const close = useCallback(() => setOpenIndex(null), []);
+  const close = useCallback(() => {
+    setSlideDir(null);
+    setOpenIndex(null);
+  }, []);
 
   const move = useCallback(
     (direction: 1 | -1) => {
+      setSlideDir(direction);
       setOpenIndex((current) => {
         if (current === null) return current;
         return (current + direction + cakes.length) % cakes.length;
@@ -113,7 +119,7 @@ export default function CakeGallery({ cakes }: { cakes: Cake[] }) {
                   fill
                   loading="lazy"
                   quality={70}
-                  sizes="(max-width: 1100px) 46vw, 32vw"
+                  sizes="(max-width: 900px) 46vw, 32vw"
                 />
               </button>
               <figcaption>
@@ -165,16 +171,21 @@ export default function CakeGallery({ cakes }: { cakes: Cake[] }) {
             >
               <X size={18} aria-hidden="true" />
             </button>
-            <div className="lightbox-media">
+            <div
+              className="lightbox-media"
+              key={active.src}
+              data-slide={slideDir === 1 ? "next" : slideDir === -1 ? "prev" : undefined}
+            >
               <Image
                 src={active.src}
                 alt={active.alt}
                 width={active.width}
                 height={active.height}
-                loading="lazy"
+                loading="eager"
                 quality={75}
-                sizes="(max-width: 900px) 92vw, 640px"
-                className="lightbox-image"
+                sizes="(max-width: 650px) 94vw, 560px"
+                className={`lightbox-image${loadedSrc === active.src ? " is-loaded" : ""}`}
+                onLoad={() => setLoadedSrc(active.src)}
               />
             </div>
             <div className="lightbox-bar">

@@ -1,9 +1,11 @@
-import Image from "next/image";
 import type { CSSProperties } from "react";
+import Image from "next/image";
 import { ArrowDown, ArrowUpRight, Mail, MapPin, Sparkles } from "lucide-react";
 import CakeGallery from "@/components/cake-gallery";
+import MotionController from "@/components/motion-controller";
 import OccasionBanner from "@/components/occasion-banner";
 import OccasionSpotlight from "@/components/occasion-spotlight";
+import PointerTilt from "@/components/pointer-tilt";
 import { getCurrentOccasion } from "@/lib/current-occasion";
 import { orderMessage, site, whatsappOrderLink } from "@/lib/site";
 
@@ -45,7 +47,7 @@ const cakes = [
   },
   {
     src: "/A little lavender magic.jpeg",
-    alt: "A lavender cake decorated with fondant butterflies",
+    alt: "A pink and lavender cake decorated with pink butterflies and sugar pearls",
     name: "A little lavender magic",
     width: 720,
     height: 1280,
@@ -59,7 +61,7 @@ const cakes = [
   },
   {
     src: "/Blue, with a little sparkle.png",
-    alt: "A blue celebration cake decorated with colorful details",
+    alt: "A blue anniversary cake topped with a red rose, gold sphere, and Happy Anniversary topper",
     name: "Blue, with a little sparkle",
     width: 941,
     height: 1672,
@@ -87,7 +89,7 @@ const cakes = [
   },
   {
     src: "/Chocolate, made to share.png",
-    alt: "A chocolate cake topped with chocolate decorations",
+    alt: "A chocolate drip cake topped with whipped chocolate rosettes and chocolate chips",
     name: "Chocolate, made to share",
     width: 941,
     height: 1672,
@@ -108,7 +110,7 @@ const cakes = [
   },
   {
     src: "/Sweet Moment Celebration Cake.png",
-    alt: "A white celebration cake decorated with red roses and gold details",
+    alt: "A white celebration cake topped with red heart decorations, gold leaf, and silver sugar pearls",
     name: "Sweet Moment Celebration Cake",
     width: 1449,
     height: 1086,
@@ -128,7 +130,8 @@ export default async function Home() {
     : undefined;
 
   return (
-    <main data-occasion={active?.occasion.id} style={occasionStyle}>
+    <div data-occasion={active?.occasion.id} style={occasionStyle}>
+      <MotionController />
       {active ? <OccasionBanner active={active} /> : null}
       <header className="site-header">
         <a className="brand-lockup" href="#top" aria-label={`${site.name} home`}>
@@ -137,6 +140,8 @@ export default async function Home() {
             alt=""
             width={818}
             height={420}
+            loading="eager"
+            sizes="(max-width: 650px) 66px, 90px"
           />
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -149,6 +154,7 @@ export default async function Home() {
         </a>
       </header>
 
+      <main>
       <section className="hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow"><Sparkles size={14} aria-hidden="true" /> Sweet surprises, made in Bihar</p>
@@ -165,42 +171,48 @@ export default async function Home() {
           </div>
           <div className="hero-location"><MapPin size={16} aria-hidden="true" /><span>Made with love in {site.shortLocation}</span></div>
         </div>
-        <div className="hero-art">
+        <PointerTilt className="hero-art">
           <div className="hero-photo-wrap">
             <Image
               className="hero-photo"
               src="/Sweet Moment Celebration Cake.png"
-              alt="A finished white celebration cake with red roses and gold details"
+              alt="A white celebration cake topped with red heart decorations, gold leaf, and silver sugar pearls"
               fill
               preload
               quality={75}
-              sizes="(max-width: 760px) 88vw, 48vw"
+              sizes="(max-width: 650px) 88vw, 48vw"
             />
           </div>
           <div className="hero-note"><span>For the moments</span><span>you want to make yours.</span></div>
           <div className="hero-sticker" aria-hidden="true">made<br />to make<br /><i>you smile</i></div>
-        </div>
+        </PointerTilt>
         <div className="hero-bottom-rule" aria-hidden="true"><span>01</span><span>BAKED FOR YOUR MOMENTS</span><span>✳</span></div>
       </section>
 
       <section className="special-section" aria-labelledby="special-title">
-        <div className="special-image">
+        <div className="special-image" data-reveal="wipe">
           <Image
-            src="/Nut-Topped Chocolate Box Treats.png"
-            alt="A box of chocolate treats topped with nuts and chocolate pieces"
+            src="/Chocolate, made to share.png"
+            alt="A chocolate drip cake topped with whipped chocolate rosettes and chocolate chips"
             fill
             loading="lazy"
             quality={70}
-            sizes="(max-width: 760px) 100vw, 42vw"
+            sizes="(max-width: 650px) 100vw, 42vw"
           />
         </div>
         <div className="special-copy">
           <p className="eyebrow eyebrow--rose"><span className="eyebrow-dot" /> {site.offer.eyebrow}</p>
           <h2 id="special-title">{site.offer.name}<br /><em>for your kind of day.</em></h2>
           <p>{site.offer.description} Tell us what you&apos;re celebrating and we&apos;ll start dreaming up the details together.</p>
-          <div className="occasion-list" aria-label="Occasions">
+          <div className="occasion-list" role="group" aria-label="Occasions">
             {site.offer.occasions.map((occasion, index) => (
-              <span key={occasion}><b>0{index + 1}</b>{occasion}</span>
+              <span
+                key={occasion}
+                data-reveal="slide"
+                style={{ "--reveal-delay": `${index * 55}ms` } as CSSProperties}
+              >
+                <b>0{index + 1}</b>{occasion}
+              </span>
             ))}
           </div>
           <a className="button button--rose" href={whatsappOrderLink(orderMessage())} target="_blank" rel="noreferrer">
@@ -258,14 +270,14 @@ export default async function Home() {
           </a>
         </div>
         <ol className="order-steps">
-          <li><span>01</span><div><h3>Tell us the occasion</h3><p>A birthday, wedding, or surprise. Share your date and the idea in your head.</p></div></li>
-          <li><span>02</span><div><h3>Let&apos;s dream up the details</h3><p>We&apos;ll talk through the design and what will make it feel like yours.</p></div></li>
-          <li><span>03</span><div><h3>Make a little joy happen</h3><p>Once the details are settled, your cake is one step closer to the celebration.</p></div></li>
+          <li data-reveal="step"><span>01</span><div><h3>Tell us the occasion</h3><p>A birthday, wedding, or surprise. Share your date and the idea in your head.</p></div></li>
+          <li data-reveal="step" style={{ "--reveal-delay": "90ms" } as CSSProperties}><span>02</span><div><h3>Let&apos;s dream up the details</h3><p>We&apos;ll talk through the design and what will make it feel like yours.</p></div></li>
+          <li data-reveal="step" style={{ "--reveal-delay": "180ms" } as CSSProperties}><span>03</span><div><h3>Make a little joy happen</h3><p>Once the details are settled, your cake is one step closer to the celebration.</p></div></li>
         </ol>
       </section>
 
       <section className="closing-section" aria-labelledby="closing-title">
-        <div className="closing-mark" aria-hidden="true">✳</div>
+        <div className="closing-mark" aria-hidden="true" data-reveal="mark">✳</div>
         <p className="eyebrow eyebrow--rose">Sweet surprises and little joys</p>
         <h2 id="closing-title">Let&apos;s make something<br /><em>worth remembering.</em></h2>
         <a className="button button--dark" href={orderLink} target="_blank" rel="noreferrer">
@@ -273,6 +285,7 @@ export default async function Home() {
         </a>
         <p className="closing-location"><MapPin size={15} aria-hidden="true" /> {site.location}</p>
       </section>
+      </main>
 
       <footer className="site-footer">
         <span>© 2026 {site.name}</span>
@@ -280,6 +293,6 @@ export default async function Home() {
         <a href={`mailto:${site.supportEmail}`}><Mail size={14} aria-hidden="true" /> {site.supportEmail}</a>
         <a href={orderLink} target="_blank" rel="noreferrer">Say hello on WhatsApp <ArrowUpRight size={14} aria-hidden="true" /></a>
       </footer>
-    </main>
+    </div>
   );
 }

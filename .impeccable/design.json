@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T11:41:36+05:30",
+  "title": "Design System: Junaira Bakes",
+  "extensions": {
+    "colorMeta": {
+      "vanilla-paper": {
+        "role": "neutral",
+        "displayName": "Vanilla Paper",
+        "canonical": "#fffaf5",
+        "tonalRamp": ["#0e0b08", "#262421", "#45423e", "#68625d", "#8b857f", "#b0aaa4", "#d1cdc8", "#f1eeeb"]
+      },
+      "crumb-paper": {
+        "role": "neutral",
+        "displayName": "Crumb Paper",
+        "canonical": "#f6eee6",
+        "tonalRamp": ["#0f0a06", "#262321", "#46413d", "#68625c", "#8c857e", "#b0a9a3", "#d2cdc8", "#f1eeeb"]
+      },
+      "icing-hairline": {
+        "role": "neutral",
+        "displayName": "Icing Hairline",
+        "canonical": "#e8dbd1",
+        "tonalRamp": ["#110904", "#272320", "#48413b", "#6b6159", "#8f847b", "#b4a8a0", "#d4ccc6", "#f3ede9"]
+      },
+      "warm-vanilla": {
+        "role": "neutral",
+        "displayName": "Warm Vanilla",
+        "canonical": "#fff9f1",
+        "tonalRamp": ["#0e0a06", "#262421", "#45423d", "#67625c", "#8b857e", "#afaaa3", "#d1cdc8", "#f0eeeb"]
+      },
+      "cocoa-ink": {
+        "role": "primary",
+        "displayName": "Cocoa Ink",
+        "canonical": "#38251f",
+        "tonalRamp": ["#160603", "#2a221f", "#4d3f3a", "#725e58", "#988079", "#bba59e", "#dacac4", "#f6ece8"]
+      },
+      "mocha-muted": {
+        "role": "neutral",
+        "displayName": "Mocha Muted",
+        "canonical": "#77625a",
+        "tonalRamp": ["#150703", "#2a221f", "#4c3f39", "#715f57", "#978178", "#baa69d", "#dacac3", "#f6ece8"]
+      },
+      "deep-cocoa": {
+        "role": "primary",
+        "displayName": "Deep Cocoa",
+        "canonical": "#553225",
+        "tonalRamp": ["#1d0200", "#2f201b", "#553c32", "#7c5a4d", "#a47b6c", "#c7a193", "#e4c7bc", "#fdeae3"]
+      },
+      "cocoa-scrim": {
+        "role": "neutral",
+        "displayName": "Cocoa Scrim",
+        "canonical": "#2f1d16d9",
+        "tonalRamp": ["#160703", "#2a221f", "#4d3f39", "#725e57", "#978078", "#bba59d", "#dacac4", "#f6ece8"]
+      },
+      "rose-frosting": {
+        "role": "secondary",
+        "displayName": "Rose Frosting",
+        "canonical": "#da6c81",
+        "tonalRamp": ["#2f0001", "#3c161d", "#6b2936", "#9b4153", "#c96073", "#ec8999", "#ffb7c0", "#ffe0e6"]
+      },
+      "rose-jam": {
+        "role": "secondary",
+        "displayName": "Rose Jam",
+        "canonical": "#b1425a",
+        "tonalRamp": ["#310001", "#3d151d", "#6d2736", "#9e3e53", "#cc5d73", "#ef8799", "#ffb5c0", "#ffe0e6"]
+      },
+      "blush-icing": {
+        "role": "tertiary",
+        "displayName": "Blush Icing",
+        "canonical": "#efd0d1",
+        "tonalRamp": ["#170507", "#2b2121", "#4f3d3e", "#745c5d", "#9a7e7f", "#bea3a4", "#dcc8c9", "#f8ebeb"]
+      },
+      "blush-wash": {
+        "role": "tertiary",
+        "displayName": "Blush Wash",
+        "canonical": "#f5e9e2",
+        "tonalRamp": ["#110906", "#272321", "#47413d", "#6a615c", "#8e847d", "#b3a8a3", "#d4ccc8", "#f2edeb"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero H1 only; italic em words switch to Rose Frosting."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s across offer, gallery, order, and closing."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Photo captions, hero note, order step headings, and lightbox name."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptive paragraphs, hero copy, offer copy, and order steps."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase eyebrows, navigation, buttons, and meta labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "note-paper",
+        "value": "0 10px 35px #4e342113",
+        "purpose": "Hero note card — pasted-paper lift."
+      },
+      {
+        "name": "button-hover",
+        "value": "0 9px 24px #4a281a24",
+        "purpose": "Hovered pill buttons keep the pointer target still while the shadow grows and the arrow icon nudges."
+      },
+      {
+        "name": "lightbox",
+        "value": "0 14px 34px color-mix(in srgb, var(--cocoa) 13%, transparent)",
+        "purpose": "Lightbox dialog floating above the cocoa scrim."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hero-photo-unfurl",
+        "value": "0.9s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hero arch photo unfurls downward via clip-path on load."
+      },
+      {
+        "name": "hero-photo-settle",
+        "value": "1.15s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hero photo settles from scale 1.07 to 1 as the unfurl completes."
+      },
+      {
+        "name": "hero-note-in",
+        "value": "0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.14s",
+        "purpose": "Hero note card slides in from the left and settles."
+      },
+      {
+        "name": "hero-sticker-in",
+        "value": "0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.34s",
+        "purpose": "Hero round sticker stamps down into its 9deg tilt."
+      },
+      {
+        "name": "pointer-tilt",
+        "value": "0.45s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hero photo, note, and sticker translate on separate depths from --tilt-x/--tilt-y on fine-pointer devices."
+      },
+      {
+        "name": "offer-wipe",
+        "value": "0.85s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Offer photo wipes open left-to-right on entry; its image settles from scale 1.06 over 0.95s."
+      },
+      {
+        "name": "occasion-slide",
+        "value": "0.55s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Occasion labels slide in from -12px with a 55ms stagger capped at 110ms."
+      },
+      {
+        "name": "order-step-rise",
+        "value": "0.55s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Order steps rise 14px into view with a 90ms stagger capped at 180ms."
+      },
+      {
+        "name": "closing-mark-turn",
+        "value": "0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Closing mark turns in from -35deg and scale 0.7 when observed."
+      },
+      {
+        "name": "gallery-reveal",
+        "value": "0.28s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "purpose": "Newly revealed gallery cards fade up 10px, staggered 30ms per card."
+      },
+      {
+        "name": "lightbox-in",
+        "value": "0.24s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "purpose": "Lightbox opens from translateY(8px) scale(0.99) to rest; gated behind prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "lightbox-slide",
+        "value": "0.24s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Loaded lightbox images slide in from ±14px at full opacity; the fixed media stage prevents layout jumps and never paints empty. Reduced motion swaps instantly."
+      },
+      {
+        "name": "control-hover",
+        "value": "0.2s ease / 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Buttons and controls change color and shadow over 0.2s while arrow icons nudge on a child over 0.3s."
+      },
+      {
+        "name": "photo-zoom",
+        "value": "0.5s ease",
+        "purpose": "Gallery image scales to 1.035 on hover or focus while the photo button stays still."
+      }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "650px" },
+      { "name": "tablet", "value": "900px" },
+      { "name": "wide", "value": "1441px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Dark Order Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Primary conversion pill on light surfaces: header CTA, hero CTA, and closing CTA.",
+      "html": "<button class=\"ds-btn-dark\" type=\"button\">Let's plan your cake <svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></button>",
+      "css": ".ds-btn-dark { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--cocoa, #553225); color: var(--on-dark, #fff9f1); font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 12px; font-weight: 700; line-height: 1.2; letter-spacing: 0.025em; cursor: pointer; transition: box-shadow 0.2s ease, background 0.2s ease; } .ds-btn-dark svg { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-dark:hover { background: #70422f; box-shadow: 0 9px 24px #4a281a24; } .ds-btn-dark:hover svg, .ds-btn-dark:focus-visible svg { transform: translate(2px, -2px); } .ds-btn-dark:active { background: #5e3728; box-shadow: 0 2px 8px #4a281a14; } .ds-btn-dark:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Rose Offer Button",
+      "kind": "button",
+      "refersTo": "button-rose",
+      "description": "Rose accent pill used for the offer band's design inquiry CTA.",
+      "html": "<button class=\"ds-btn-rose\" type=\"button\">Ask about your design <svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></button>",
+      "css": ".ds-btn-rose { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--rose-strong, #b1425a); color: #ffffff; font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 12px; font-weight: 700; line-height: 1.2; letter-spacing: 0.025em; cursor: pointer; transition: box-shadow 0.2s ease, background 0.2s ease; } .ds-btn-rose svg { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-rose:hover { background: #a9465d; box-shadow: 0 9px 24px #4a281a24; } .ds-btn-rose:hover svg, .ds-btn-rose:focus-visible svg { transform: translate(2px, -2px); } .ds-btn-rose:active { background: #9e3e53; box-shadow: 0 2px 8px #4a281a14; } .ds-btn-rose:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Cream Order Button",
+      "kind": "button",
+      "refersTo": "button-cream",
+      "description": "Cream pill that carries the primary action on the Deep Cocoa order band.",
+      "html": "<button class=\"ds-btn-cream\" type=\"button\">Start a WhatsApp order <svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></button>",
+      "css": ".ds-btn-cream { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 0 22px; border: 0; border-radius: 999px; background: #fff5ea; color: var(--cocoa, #553225); font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 12px; font-weight: 700; line-height: 1.2; letter-spacing: 0.025em; cursor: pointer; transition: box-shadow 0.2s ease, background 0.2s ease; } .ds-btn-cream svg { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-cream:hover { box-shadow: 0 9px 24px #4a281a24; } .ds-btn-cream:hover svg, .ds-btn-cream:focus-visible svg { transform: translate(2px, -2px); } .ds-btn-cream:active { box-shadow: 0 2px 8px #4a281a14; } .ds-btn-cream:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Small Header Button",
+      "kind": "button",
+      "refersTo": "button-small",
+      "description": "Compact dark pill for the header order CTA.",
+      "html": "<button class=\"ds-btn-small\" type=\"button\">Order on WhatsApp <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></button>",
+      "css": ".ds-btn-small { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 42px; padding: 0 17px; border: 0; border-radius: 999px; background: var(--cocoa, #553225); color: var(--on-dark, #fff9f1); font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 11px; font-weight: 700; line-height: 1.2; letter-spacing: 0.025em; cursor: pointer; transition: box-shadow 0.2s ease, background 0.2s ease; } .ds-btn-small svg { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-small:hover { background: #70422f; box-shadow: 0 9px 24px #4a281a24; } .ds-btn-small:hover svg, .ds-btn-small:focus-visible svg { transform: translate(2px, -2px); } .ds-btn-small:active { background: #5e3728; box-shadow: 0 2px 8px #4a281a14; } .ds-btn-small:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "nav",
+      "description": "Quiet secondary link beside the hero CTA and under the gallery.",
+      "html": "<a class=\"ds-text-link\" href=\"#cakes\">See the little joys <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/></svg></a>",
+      "css": ".ds-text-link { display: inline-flex; align-items: center; gap: 7px; color: #745e55; font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 11px; font-weight: 700; text-decoration: none; transition: color 0.2s ease; } .ds-text-link:hover { color: var(--rose-strong, #b1425a); } .ds-text-link:active { color: var(--cocoa, #553225); } .ds-text-link:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Show More Pill",
+      "kind": "button",
+      "refersTo": "gallery-more",
+      "description": "Outlined pill that reveals the next batch of three gallery cakes.",
+      "html": "<button class=\"ds-gallery-more\" type=\"button\">Show 3 more cakes <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/></svg></button>",
+      "css": ".ds-gallery-more { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 0 20px; border: 1px solid var(--cocoa, #553225); border-radius: 999px; background: transparent; color: var(--cocoa, #553225); font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 11px; font-weight: 700; letter-spacing: 0.025em; cursor: pointer; transition: background 0.2s ease, color 0.2s ease; } .ds-gallery-more svg { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-gallery-more:hover { background: var(--cocoa, #553225); color: var(--on-dark, #fff9f1); } .ds-gallery-more:hover svg, .ds-gallery-more:focus-visible svg { transform: translateY(2px); } .ds-gallery-more:active { background: var(--ink, #38251f); color: var(--on-dark, #fff9f1); } .ds-gallery-more:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Gallery Card",
+      "kind": "card",
+      "description": "Square-cropped photo tile with a two-digit numeral and serif caption; opens the lightbox.",
+      "html": "<figure class=\"ds-gallery-card\"><button class=\"ds-gallery-photo\" type=\"button\" aria-label=\"Open A little bear birthday\"><span class=\"ds-gallery-photo-img\" aria-hidden=\"true\"></span></button><figcaption><span>01</span>A little bear birthday</figcaption></figure>",
+      "css": ".ds-gallery-card { margin: 0; width: 220px; max-width: 100%; } .ds-gallery-photo { position: relative; display: block; width: 100%; aspect-ratio: 0.82; padding: 0; border: 0; overflow: hidden; background: var(--paper-deep, #f6eee6); cursor: zoom-in; } .ds-gallery-photo-img { position: absolute; inset: 0; display: block; background: linear-gradient(145deg, var(--paper-deep, #f6eee6), var(--rose-light, #efd0d1)); transition: transform 0.5s ease; } .ds-gallery-photo:hover .ds-gallery-photo-img, .ds-gallery-photo:focus-visible .ds-gallery-photo-img { transform: scale(1.035); } .ds-gallery-photo:active .ds-gallery-photo-img { transform: scale(1.02); } .ds-gallery-photo:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 3px; } .ds-gallery-card figcaption { display: flex; align-items: center; gap: 10px; padding-top: 13px; color: var(--cocoa, #553225); font-family: Georgia, \"Times New Roman\", serif; font-size: 14px; line-height: 1.35; } .ds-gallery-card figcaption span { color: var(--rose-strong, #b1425a); font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 9px; letter-spacing: 0.08em; }"
+    },
+    {
+      "name": "Lightbox Control",
+      "kind": "button",
+      "refersTo": "lightbox-control",
+      "description": "44px circular close and next/previous controls for the native dialog lightbox.",
+      "html": "<div class=\"ds-lightbox-controls\"><button class=\"ds-lightbox-control ds-lightbox-control--close\" type=\"button\" aria-label=\"Close larger view\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button><button class=\"ds-lightbox-control\" type=\"button\" aria-label=\"Next cake\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button></div>",
+      "css": ".ds-lightbox-controls { display: inline-flex; align-items: center; gap: 8px; } .ds-lightbox-control { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 1px solid var(--line, #e8dbd1); border-radius: 50%; background: transparent; color: var(--cocoa, #553225); cursor: pointer; transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease; } .ds-lightbox-control--close { background: var(--paper, #fffaf5); } .ds-lightbox-control:hover { background: var(--cocoa, #553225); color: var(--on-dark, #fff9f1); border-color: var(--cocoa, #553225); } .ds-lightbox-control:active { background: var(--ink, #38251f); color: var(--on-dark, #fff9f1); border-color: var(--ink, #38251f); } .ds-lightbox-control:focus-visible { outline: 2px solid var(--rose-strong, #b1425a); outline-offset: 2px; }"
+    },
+    {
+      "name": "Hero Keepsake",
+      "kind": "custom",
+      "description": "Signature composition: pasted note card with an italic rose line and a tilted round sticker.",
+      "html": "<div class=\"ds-hero-keepsake\"><div class=\"ds-hero-note\"><span>For the moments</span><span>you want to make yours.</span></div><span class=\"ds-hero-sticker\" aria-hidden=\"true\">made<br>to make<br><i>you smile</i></span></div>",
+      "css": ".ds-hero-keepsake { position: relative; padding: 28px 116px 40px 28px; background: var(--paper, #fffaf5); } .ds-hero-note { display: inline-flex; flex-direction: column; padding: 17px 20px; border: 1px solid var(--line, #e8dbd1); background: var(--paper, #fffaf5); color: var(--cocoa, #553225); font-family: Georgia, \"Times New Roman\", serif; font-size: 15px; line-height: 1.45; box-shadow: 0 10px 35px #4e342113; } .ds-hero-note span:last-child { font-style: italic; color: var(--rose-strong, #b1425a); } .ds-hero-sticker { position: absolute; top: 28px; right: 0; width: 86px; height: 86px; border-radius: 50%; display: grid; place-content: center; text-align: center; background: #e9b7b5; color: #633c30; font-family: Georgia, \"Times New Roman\", serif; font-size: 13px; line-height: 1.1; transform: rotate(9deg); } .ds-hero-sticker i { color: #7e3342; }"
+    },
+    {
+      "name": "Eyebrow Label",
+      "kind": "custom",
+      "description": "Uppercase tracked label introducing sections, with a rose-dot variant.",
+      "html": "<p class=\"ds-eyebrow ds-eyebrow--rose\"><span class=\"ds-eyebrow-dot\" aria-hidden=\"true\"></span>Made for their moment</p>",
+      "css": ".ds-eyebrow { margin: 0 0 16px; display: flex; align-items: center; gap: 9px; color: #765e53; font-family: var(--sans, Arial, Helvetica, sans-serif); font-size: 10px; font-weight: 700; letter-spacing: 0.16em; line-height: 1.2; text-transform: uppercase; } .ds-eyebrow--rose { color: var(--rose-strong, #b1425a); } .ds-eyebrow-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--rose, #da6c81); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Keepsake Scrapbook",
+    "overview": "Junaira Bakes' visual language behaves like a family album of celebrations: cream paper pages, pasted cake photographs, small note cards, a tilted round sticker, and serif headlines with a rose pen. The cake is the keepsake, and the page frames it with quiet craft instead of sales furniture.\n\nThe mood is warm, handmade, and quietly editorial. Generous whitespace, tonal paper layers, and understated cocoa-and-rose accents keep the surface intimate, while hard-edged photo frames and precise hairline rules keep it composed. The system deliberately rejects glossy e-commerce storefronts, neon discount flyers, clinical bakery templates, bold playful candy graphics, and anything that reads like a generic cart-and-checkout shop.",
+    "keyCharacteristics": [
+      "Cream-paper canvas layered with Crumb Paper and Blush Wash panels",
+      "Georgia serif display paired with Arial/Helvetica labels and body copy",
+      "Deep Cocoa action buttons and surfaces; Rose Frosting italic emphasis and Rose Jam accents",
+      "Paper-flat blocks with 1px Icing Hairline rules; shadows only on keepsake notes, hovered controls, and the lightbox",
+      "Pill-shaped actions, square-edged photo frames, and an arch-topped hero portrait",
+      "Hand-written CSS in `app/globals.css` driven by CSS custom properties on `:root`; no Tailwind utility classes or shadcn components are rendered"
+    ],
+    "rules": [
+      {
+        "name": "The Rose Is for Emphasis Rule",
+        "body": "Rose never fills a large page surface; it appears as italic display words, numerals, icons, selection, and rose CTAs. Visual mass comes from Vanilla Paper, Crumb Paper, Blush Wash, and Deep Cocoa.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Papers Rule",
+        "body": "Light surfaces stay within Vanilla Paper, Crumb Paper, and Blush Wash. Dark moments use Deep Cocoa; do not introduce new background tints.",
+        "section": "colors"
+      },
+      {
+        "name": "The Italic Rose Rule",
+        "body": "Display emphasis is always an italic <em> in Rose Frosting (Rose Jam on Blush Wash), never bold or underlined.",
+        "section": "typography"
+      },
+      {
+        "name": "The Quiet Lift Rule",
+        "body": "Shadows only signal a keepsake element (hero note or sticker) or a floating/interactive layer (lightbox, hovered button). Static blocks stay flat and rely on hairlines and tonal paper.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep light surfaces on Vanilla Paper (#fffaf5), Crumb Paper (#f6eee6), or Blush Wash (#f5e9e2); use Deep Cocoa (#553225) for dark bands.",
+      "Do set display emphasis with italic <em> in Rose Frosting (#da6c81, or Rose Jam on Blush Wash) — or #e6a8ac on cocoa.",
+      "Do use pill actions (999px radius) at 52px height (42px small) and square-cropped photos.",
+      "Do reserve the arch frame (46% 46% 12px 12px) for hero-style portrait imagery and 50% circles for stickers and controls.",
+      "Do keep shadows to the three recorded lifts (hero note, hovered buttons, lightbox) and separate static blocks with 1px Icing Hairline rules.",
+      "Do pair a two-digit Rose Jam numeral with a Georgia caption for gallery items.",
+      "Do preserve the explicit :focus-visible rings (2px Rose Jam, 2–3px offset) and the prefers-reduced-motion overrides."
+    ],
+    "donts": [
+      "Don't introduce glossy e-commerce styling, neon discount-flyer colors, or clinical bakery templates.",
+      "Don't use rose as a large background fill; keep it to italics, numerals, icons, selection, and rose CTAs.",
+      "Don't add background tints outside Vanilla Paper, Crumb Paper, Blush Wash, and Deep Cocoa.",
+      "Don't round gallery or offer photos into cards; keep hard square crops (0 radius) and save 2px for the lightbox.",
+      "Don't bold or underline display emphasis; italic rose <em> is the only established pattern.",
+      "Don't use stock imagery or invent visual proof; the gallery relies on real delivered cake photographs."
+    ]
+  }
+}

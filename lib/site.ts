@@ -8,7 +8,7 @@ export const site = {
   whatsappNumber,
   supportEmail: "support@junariabakes.shop",
   offer: {
-    eyebrow: "Daily special",
+    eyebrow: "Made for your celebration",
     name: "Designer drip cakes",
     description: "Stylish cakes for modern celebrations.",
     occasions: ["Birthday", "Wedding", "Custom"],

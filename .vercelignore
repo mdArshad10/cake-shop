@@ -1,0 +1,10 @@
+node_modules
+.next
+.vercel
+.env*
+.agents
+.commandcode
+.impeccable
+campaigns
+brand
+tsconfig.tsbuildinfo

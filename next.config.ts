@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
     // Prefer AVIF where supported, with WebP as a broadly supported fallback.
     formats: ["image/avif", "image/webp"],
     qualities: [70, 75],
+    minimumCacheTTL: 2678400,
   },
   experimental: {
     agentFeedback: true,
