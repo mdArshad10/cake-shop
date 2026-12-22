@@ -6,3 +6,5 @@
 - 2026-12-02 — Public-only Google Business Profile readiness audit and four post drafts; profile and order destination need owner confirmation before publishing, saved under `campaigns/google-business-profile/`.
 - 2026-12-02 — SEO content draft for “custom birthday cakes in Darbhanga,” with query research and publication checks, saved under `campaigns/content/`.
 - 2026-12-02 — AI-search local audit for custom birthday cake queries in Darbhanga; public-search proxy only, actual engine answers not observed. Saved under `campaigns/ai-search/`.
+- 2026-12-22 — Updated public-only Google Business Profile audit for Junaira Bakes after resolving the shared Maps link; records profile details, nearby limited-view results, ranked gaps and four photo-based post drafts under `campaigns/google-business-profile/`.
+- 2026-12-22 — Public-only review plan for Junaira Bakes; no confirmed profile, direct Maps capture or review export, with a neutral all-customer ask process and competitor review evidence caveated under `campaigns/reviews-2026-12/`.

@@ -1,9 +1,10 @@
 brand:
   name: Junaira Bakes
   slug: junaira-bakes
-  url: null
+  url: https://www.junairabakes.shop/
+  google_business_profile_url: https://www.google.com/maps/place/Junaira+Bakes/@26.0218885,85.9850315,17z/data=!3m1!4b1!4m6!3m5!1s0x39edc1b7f2606ad5:0x5dba37b6d380a2a5!8m2!3d26.0218885!4d85.9850315!16s%2Fg%2F11_2hwsp39?hl=en&entry=ttu
   created: 2026-12-01
-  updated: 2026-12-01
+  updated: 2026-12-22
   category: home bakery
   depth: lite
   city: Darbhanga, Bihar
@@ -11,10 +12,10 @@ brand:
   services:
     - Celebration cakes
     - Chocolate box treats
-  phone: "+91 84337 64132 (flyer; homepage currently uses a temporary test number)"
+  phone: "+91 84337 64132 (live website WhatsApp CTA; not independently verified, absent from public Google profile)"
   rating: null
   offers: Designer drip cakes for birthdays, weddings and custom celebrations (flyer dated 2026-11-30)
-  updated: 2026-12-01
+  updated: 2026-12-22
 files:
   voice-profile.md: { updated: 2026-12-01, owner: start-here }
   positioning.md: { updated: 2026-12-01, owner: start-here }

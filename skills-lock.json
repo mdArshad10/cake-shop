@@ -7,6 +7,20 @@
       "source": "boringmarketer/boring-marketing-skills",
       "sourceType": "github"
     },
+    "audience-research": {
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "computedHash": "c14c462b26a5abe07f7b918e536719aa06d50ec904ddc19b8eb21bd963e35ebf",
+      "skillPath": "skills/audience-research/SKILL.md",
+      "source": "boringmarketer/boring-marketing-skills",
+      "sourceType": "github"
+    },
+    "brand-voice": {
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "computedHash": "ca1d5d4bc6f67ff63deb8de6e2d422884dbba801af30d157c9c2c60664483c29",
+      "skillPath": "skills/brand-voice/SKILL.md",
+      "source": "boringmarketer/boring-marketing-skills",
+      "sourceType": "github"
+    },
     "creative": {
       "commit": "bd5aaedab44368d76326d98d488697158b886679",
       "computedHash": "9c8aa30e6307afb017d5c95e85c153ab5a99a53268f9b0acdc097c3a974f656e",
@@ -14,10 +28,24 @@
       "source": "boringmarketer/boring-marketing-skills",
       "sourceType": "github"
     },
+    "direct-response-copy": {
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "computedHash": "410d27577388ca4fc0f6a8edbae50fd0f85f2c457eb4c8241c2ddd76890d7c31",
+      "skillPath": "skills/direct-response-copy/SKILL.md",
+      "source": "boringmarketer/boring-marketing-skills",
+      "sourceType": "github"
+    },
     "find-local-clients": {
       "commit": "bd5aaedab44368d76326d98d488697158b886679",
       "computedHash": "d910678ebcf56330f5661170809137ff9cd814d18b0ae1bef61287751bb6d222",
       "skillPath": "skills/find-local-clients/SKILL.md",
+      "source": "boringmarketer/boring-marketing-skills",
+      "sourceType": "github"
+    },
+    "first-screen-check": {
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "computedHash": "2d841d3d43ac8228f97151ac6478d27683265f9fd487688b802972e492ebeffa",
+      "skillPath": "skills/first-screen-check/SKILL.md",
       "source": "boringmarketer/boring-marketing-skills",
       "sourceType": "github"
     },
@@ -56,10 +84,24 @@
       "source": "boringmarketer/boring-marketing-skills",
       "sourceType": "github"
     },
+    "paid-ads": {
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "computedHash": "c6506239bcd2179b4a11cf491deafd740123fcc5f16ded1bd873abe9c998a96b",
+      "skillPath": "skills/paid-ads/SKILL.md",
+      "source": "boringmarketer/boring-marketing-skills",
+      "sourceType": "github"
+    },
     "performance-review": {
       "commit": "bd5aaedab44368d76326d98d488697158b886679",
       "computedHash": "cfcd1395e726aad782fc776a1aed198613b50eba98ec5c4aacae6fdca304a5c4",
       "skillPath": "skills/performance-review/SKILL.md",
+      "source": "boringmarketer/boring-marketing-skills",
+      "sourceType": "github"
+    },
+    "positioning-angles": {
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "computedHash": "b4fd8d81a4b9a3f1fe5b60ebb5ae9fd8254acc88d9175b7c52abb8208294ecbf",
+      "skillPath": "skills/positioning-angles/SKILL.md",
       "source": "boringmarketer/boring-marketing-skills",
       "sourceType": "github"
     },
