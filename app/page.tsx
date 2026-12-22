@@ -1,6 +1,10 @@
 import Image from "next/image";
+import type { CSSProperties } from "react";
 import { ArrowDown, ArrowUpRight, Mail, MapPin, Sparkles } from "lucide-react";
 import CakeGallery from "@/components/cake-gallery";
+import OccasionBanner from "@/components/occasion-banner";
+import OccasionSpotlight from "@/components/occasion-spotlight";
+import { getCurrentOccasion } from "@/lib/current-occasion";
 import { orderMessage, site, whatsappOrderLink } from "@/lib/site";
 
 const cakes = [
@@ -113,9 +117,19 @@ const cakes = [
 
 const orderLink = whatsappOrderLink(orderMessage());
 
-export default function Home() {
+export default async function Home() {
+  const active = await getCurrentOccasion();
+  const occasionStyle = active
+    ? ({
+        "--occasion-accent": active.occasion.theme.accent,
+        "--occasion-accent-strong": active.occasion.theme.accentStrong,
+        "--occasion-accent-soft": active.occasion.theme.accentSoft,
+      } as CSSProperties)
+    : undefined;
+
   return (
-    <main>
+    <main data-occasion={active?.occasion.id} style={occasionStyle}>
+      {active ? <OccasionBanner active={active} /> : null}
       <header className="site-header">
         <a className="brand-lockup" href="#top" aria-label={`${site.name} home`}>
           <Image
@@ -127,6 +141,7 @@ export default function Home() {
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#cakes">The cakes</a>
+          <a href="#celebrations">Celebrations</a>
           <a href="#how-to-order">How to order</a>
         </nav>
         <a className="button button--small button--dark header-order" href={orderLink} target="_blank" rel="noreferrer">
@@ -206,6 +221,31 @@ export default function Home() {
         <a className="gallery-order-link" href={whatsappOrderLink(orderMessage("a cake like one I saw on your website"))} target="_blank" rel="noreferrer">
           Have one in mind? Tell us about it <ArrowUpRight size={16} aria-hidden="true" />
         </a>
+      </section>
+
+      <section className="celebration-section" id="celebrations" aria-labelledby="celebration-title">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow eyebrow--rose">Little joys, all year</p>
+            <h2 id="celebration-title">A cake for <em>the occasion.</em></h2>
+          </div>
+          <p>From a New Year hello to a Christmas get-together, tell us the day and we’ll dream up a cake around it.</p>
+        </div>
+        {active ? <OccasionSpotlight active={active} /> : null}
+        <div className="celebration-grid">
+          <article className="celebration-card"><span>JANUARY 1</span><h3>A sweet start</h3><p>New Year sparkle, little stars and a fresh-start message.</p></article>
+          <article className="celebration-card"><span>FEBRUARY 7–14</span><h3>Valentine Week</h3><p>Rose, chocolate and sweetheart details for the people you love.</p></article>
+          <article className="celebration-card"><span>MARCH · DATE TO CONFIRM LOCALLY</span><h3>Holi colours</h3><p>A bright, playful cake for the family gathering after the colours.</p></article>
+          <article className="celebration-card"><span>AUGUST 17</span><h3>Rakhi, together</h3><p>A joyful little centrepiece for siblings sharing the day.</p></article>
+          <article className="celebration-card"><span>OCTOBER 5–9</span><h3>Pujo & Dussehra</h3><p>Festive colour and family joy for the days you choose to celebrate.</p></article>
+          <article className="celebration-card"><span>OCTOBER 29</span><h3>Diwali glow</h3><p>Warm lights, gold details and a sweet moment with your people.</p></article>
+          <article className="celebration-card"><span>DECEMBER 25</span><h3>Christmas cheer</h3><p>Make room for a little winter magic around the table.</p></article>
+          <article className="celebration-card"><span>ANY DATE</span><h3>Your own occasion</h3><p>Birthdays, anniversaries, weddings and lovely surprises, all year.</p></article>
+        </div>
+        <a className="button button--rose" href={whatsappOrderLink(orderMessage("a celebration cake"))} target="_blank" rel="noreferrer">
+          Plan a cake on WhatsApp <ArrowUpRight size={17} aria-hidden="true" />
+        </a>
+        <p className="celebration-note">Festival dates can vary by local calendar or moon sighting. Please confirm the date when you enquire.</p>
       </section>
 
       <section className="order-section" id="how-to-order" aria-labelledby="order-title">
