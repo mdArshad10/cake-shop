@@ -2,6 +2,7 @@ const whatsappNumber = "918433764132";
 
 export const site = {
   name: "Junaira Bakes",
+  url: "https://junairabakes.shop",
   tagline: "Sweet Surprises and Little Joys",
   location: "Chakka, Jorja · Baheri · Darbhanga, Bihar",
   shortLocation: "Darbhanga, Bihar",

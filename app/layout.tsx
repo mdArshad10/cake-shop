@@ -8,7 +8,7 @@ const siteUrl =
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : process.env.VERCEL_URL
       ? `https://${process.env.VERCEL_URL}`
-      : undefined);
+      : site.url);
 
 export const viewport: Viewport = {
   themeColor: "#da6c81",
